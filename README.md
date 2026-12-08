@@ -8,7 +8,9 @@ It's a personal project, built for one collector. This repository is the code wi
 
 ## Try the demo
 
-You need Python 3 (for a tiny local web server) and a recent browser.
+**Online:** <https://pika-pika-binder-demo.thomasmcheesman.workers.dev> (static files on Cloudflare, no server code, no data).
+
+**On your own computer:** you need Python 3 (for a tiny local web server) and a recent browser.
 
 ```sh
 git clone https://github.com/DriftingSplash9/pika-pika-binder-demo.git
