@@ -67,6 +67,14 @@ npm test
 
 runs the battle rules check and a short pack simulation.
 
+## Author
+
+Built by Thomas Cheesman: [tc-ventures.ca](https://tc-ventures.ca) · [thomascheesman.ca](https://thomascheesman.ca)
+
+## License
+
+The code is under the [MIT License](LICENSE). Card names, card data and prices belong to their sources (below), and the Pokémon names and marks to their owners.
+
 ## Credits
 
 - Card data: [TCGdex](https://tcgdex.dev) and the [Pokémon TCG API](https://pokemontcg.io).
