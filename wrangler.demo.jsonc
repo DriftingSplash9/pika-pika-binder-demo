@@ -2,7 +2,8 @@
 {
   "name": "pika-pika-binder-demo",
   "compatibility_date": "2026-11-01",
-  "workers_dev": true,
+  "workers_dev": false,
+  "routes": [{ "pattern": "binder-demo.tc-ventures.ca", "custom_domain": true }],
   "preview_urls": false,
   "assets": { "directory": "./public", "not_found_handling": "none" }
 }

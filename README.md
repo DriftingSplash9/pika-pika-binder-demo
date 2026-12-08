@@ -8,7 +8,7 @@ It's a personal project, built for one collector. This repository is the code wi
 
 ## Try the demo
 
-**Online:** <https://pika-pika-binder-demo.thomasmcheesman.workers.dev> (static files on Cloudflare, no server code, no data).
+**Online:** <https://binder-demo.tc-ventures.ca> (static files on Cloudflare, no server code, no data).
 
 **On your own computer:** you need Python 3 (for a tiny local web server) and a recent browser.
 
