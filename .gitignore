@@ -1,0 +1,23 @@
+# Local export tooling and its notes (never public)
+.export/
+
+# Dependencies and local Wrangler state
+node_modules
+.wrangler
+
+# Your own deployment settings and secrets
+wrangler.jsonc
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+*.pem
+*.key
+
+# Database dumps and caches
+*.sql
+!schema.sql
+*.sqlite
+*.sqlite3
+*.db
+tools/.dex-cache/

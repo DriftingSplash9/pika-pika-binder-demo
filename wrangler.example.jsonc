@@ -1,0 +1,17 @@
+// Copy to wrangler.jsonc and fill in your own values. Never commit the real file.
+// Then: npx wrangler d1 create <your-db-name>; npx wrangler d1 execute <your-db-name> --remote --file schema.sql
+//       npx wrangler secret put PASS_HASH   (format: pbkdf2$<iterations>$<salt b64>$<hash b64>)
+//       npx wrangler secret put SESSION_KEY (a long random string)
+//       npx wrangler deploy
+{
+  "name": "binder",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "binder.example.com", "custom_domain": true }],
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": true, "html_handling": "none", "not_found_handling": "none" },
+  "ai": { "binding": "AI" },
+  "d1_databases": [{ "binding": "DB", "database_name": "binder-data", "database_id": "<your-d1-database-id>" }],
+  "observability": { "enabled": false }
+}
